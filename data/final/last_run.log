@@ -1,0 +1,114 @@
+ERCOT hourly load ...
+  [load] 2018: 8,760 hours
+  [load] 2019: 8,760 hours
+  [load] 2020: 8,784 hours
+  [load] 2021: 8,760 hours
+  [load] 2022: 8,760 hours
+  [load] 2023: 8,760 hours
+  [load] 2024: 8,784 hours
+  [load] 2025: 8,760 hours
+ERCOT fuel mix ...
+  [fuel mix] 2018: 8,760 hours
+  [fuel mix] 2019: 8,760 hours
+  [fuel mix] 2020: 8,784 hours
+  [fuel mix] 2021: 8,760 hours
+  [fuel mix] 2022: 8,760 hours
+  [fuel mix] 2023: 8,760 hours
+  [fuel mix] 2024: 8,784 hours
+  [fuel mix] 2025: 8,760 hours
+EIA-930 ...
+  [EIA-930] 2018 Jan_Jun: 4,343 hours
+  [EIA-930] 2018 Jul_Dec: 4,417 hours
+  [EIA-930] 2019 Jan_Jun: 4,343 hours
+  [EIA-930] 2019 Jul_Dec: 4,417 hours
+  [EIA-930] 2020 Jan_Jun: 4,367 hours
+  [EIA-930] 2020 Jul_Dec: 4,417 hours
+  [EIA-930] 2021 Jan_Jun: 4,343 hours
+  [EIA-930] 2021 Jul_Dec: 4,417 hours
+  [EIA-930] 2022 Jan_Jun: 4,343 hours
+  [EIA-930] 2022 Jul_Dec: 4,417 hours
+  [EIA-930] 2023 Jan_Jun: 4,343 hours
+  [EIA-930] 2023 Jul_Dec: 4,417 hours
+  [EIA-930] 2024 Jan_Jun: 4,367 hours
+  [EIA-930] 2024 Jul_Dec: 4,417 hours
+  [EIA-930] 2025 Jan_Jun: 4,343 hours
+  [EIA-930] 2025 Jul_Dec: 4,417 hours
+Building panel ...
+
+ERCOT hourly panel -- data quality report
+============================================
+
+Rows: 70,128   Range (UTC): 2018-01-01 07:00:00+00:00 -> 2026-01-01 06:00:00+00:00
+Hours missing from the UTC timeline: 0
+
+Missing values by column (count):
+  gen_storage_charging_mw           35,064
+  eia_demand_mw                         72
+  eia_demand_forecast_mw               144
+  eia_net_generation_mw                 72
+  eia_interchange_mw                   156
+  eia_coal_mw                        4,415
+  eia_gas_mw                         4,415
+  eia_nuclear_mw                     4,415
+  eia_hydro_mw                       4,415
+  eia_solar_mw                       4,415
+  eia_wind_mw                        4,415
+  eia_other_mw                       4,415
+  eia_battery_mw                    59,711
+
+Hours with fewer than 4 fuel-mix intervals: 0
+
+Rows per year (local time; 8760, or 8784 in leap years):
+year
+2018    8760
+2019    8760
+2020    8784
+2021    8760
+2022    8760
+2023    8760
+2024    8784
+2025    8760
+
+Cross-source checks (same quantity, two publishers):
+  ERCOT load vs EIA demand   corr=0.9998  median abs diff=0.2%  n=70,056
+  ERCOT wind vs EIA wind     corr=0.9997  median abs diff=0.2%  n=65,713
+  ERCOT solar vs EIA solar   corr=0.9998  median abs diff=1.4%  n=65,713
+
+Summary statistics (MW):
+                            mean      min      max
+load_coast_mw            13251.0   7128.0  23963.0
+load_east_mw              1656.0    854.0   3697.0
+load_far_west_mw          4820.0   1242.0   8773.0
+load_north_mw             1105.0    488.0   2732.0
+load_north_central_mw    14212.0   7405.0  28313.0
+load_south_mw             3863.0   1959.0   7156.0
+load_south_central_mw     7695.0   3955.0  15665.0
+load_west_mw              1290.0    736.0   2230.0
+load_ercot_mw            47894.0  27139.0  85464.0
+gen_biomass_mw              49.0      0.0    151.0
+gen_coal_mw               8114.0   1900.0  16692.0
+gen_gas_steam_ct_mw       3480.0    240.0  19581.0
+gen_gas_cc_mw            17561.0   2664.0  33279.0
+gen_hydro_mw                66.0      0.0    407.0
+gen_nuclear_mw            4666.0   2387.0   5143.0
+gen_other_mw               133.0   -115.0   8720.0
+gen_solar_mw              2919.0      0.0  29635.0
+gen_wind_mw              10993.0     33.0  28201.0
+gen_storage_charging_mw   -319.0  -6093.0     -3.0
+eia_demand_mw            47958.0  27371.0  85544.0
+eia_demand_forecast_mw   48197.0  26391.0  87055.0
+eia_net_generation_mw    47872.0  27353.0  85000.0
+eia_interchange_mw         -87.0  -1211.0   1194.0
+eia_coal_mw               8053.0   1933.0  15319.0
+eia_gas_mw               21234.0    411.0  51156.0
+eia_nuclear_mw            4677.0   2442.0   5157.0
+eia_hydro_mw                60.0      0.0    386.0
+eia_solar_mw              3040.0      0.0  29503.0
+eia_wind_mw              11129.0     38.0  28264.0
+eia_other_mw               118.0     -8.0  27137.0
+eia_battery_mw             564.0  -5101.0   8664.0
+gen_gas_total_mw         21042.0   3084.0  51178.0
+gen_wind_solar_mw        13912.0    166.0  46151.0
+net_load_mw              33982.0   9427.0  70428.0
+
+Done. Panel: /Users/finkierstead/Desktop/School /School - Courswork/DSCI/DSCI 311/Projects/Data/final/hourly_panel.parquet

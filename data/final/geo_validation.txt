@@ -1,0 +1,103 @@
+ERCOT weather zone geography -- validation
+============================================
+ZIP codes in ERCOT table:          2,476
+  matched to a Census ZCTA shape:  1,833 (74%; the rest are PO-box/unique ZIPs)
+Texas counties:                    254
+  assigned to an ERCOT zone:       209
+  outside ERCOT:                   45
+  split between zones (<90% one zone): 17
+
+Counties outside ERCOT (zone_zip_table = what ERCOT's ZIP table alone says):
+     county zone_zip_table  ercot_customer_share                                outside_reason
+     Crosby          north                  0.11 EIA-861: <15% of customers on ERCOT utilities
+     Donley          north                  0.09 EIA-861: <15% of customers on ERCOT utilities
+    El Paso       far_west                  0.01 EIA-861: <15% of customers on ERCOT utilities
+      Garza          north                  0.12 EIA-861: <15% of customers on ERCOT utilities
+       Gray          north                  0.04 EIA-861: <15% of customers on ERCOT utilities
+   Hemphill          north                  0.08 EIA-861: <15% of customers on ERCOT utilities
+    Hockley          north                  0.03 EIA-861: <15% of customers on ERCOT utilities
+   Hudspeth       far_west                  0.01 EIA-861: <15% of customers on ERCOT utilities
+    Roberts          north                  0.08 EIA-861: <15% of customers on ERCOT utilities
+    Wheeler          north                  0.04 EIA-861: <15% of customers on ERCOT utilities
+      Bowie          north                  0.00                     EIA-861: no ERCOT utility
+       Camp           east                  0.00                     EIA-861: no ERCOT utility
+     Carson          north                  0.00                     EIA-861: no ERCOT utility
+       Cass           east                  0.00                     EIA-861: no ERCOT utility
+     Hardin          coast                  0.00                     EIA-861: no ERCOT utility
+   Harrison           east                  0.00                     EIA-861: no ERCOT utility
+  Jefferson          coast                  0.00                     EIA-861: no ERCOT utility
+     Marion           east                  0.00                     EIA-861: no ERCOT utility
+     Morris           east                  0.00                     EIA-861: no ERCOT utility
+     Orange          coast                  0.00                     EIA-861: no ERCOT utility
+     Panola           east                  0.00                     EIA-861: no ERCOT utility
+San Jacinto          coast                  0.00                     EIA-861: no ERCOT utility
+      Tyler          coast                  0.00                     EIA-861: no ERCOT utility
+     Upshur           east                  0.00                     EIA-861: no ERCOT utility
+     Bailey            NaN                  0.00                        not in ERCOT ZIP table
+     Castro            NaN                   NaN                        not in ERCOT ZIP table
+    Cochran            NaN                  0.00                        not in ERCOT ZIP table
+     Dallam            NaN                  0.00                        not in ERCOT ZIP table
+     Gaines       far_west                   NaN                        not in ERCOT ZIP table
+      Gregg           east                  0.00                        not in ERCOT ZIP table
+       Hale            NaN                   NaN                        not in ERCOT ZIP table
+   Hansford            NaN                  0.00                        not in ERCOT ZIP table
+    Hartley          north                  0.00                        not in ERCOT ZIP table
+ Hutchinson          north                  0.00                        not in ERCOT ZIP table
+       Lamb            NaN                  0.03                        not in ERCOT ZIP table
+   Lipscomb            NaN                  0.00                        not in ERCOT ZIP table
+      Moore            NaN                  0.00                        not in ERCOT ZIP table
+  Ochiltree            NaN                  0.00                        not in ERCOT ZIP table
+     Parmer            NaN                   NaN                        not in ERCOT ZIP table
+     Potter          north                  0.00                        not in ERCOT ZIP table
+    Randall            NaN                   NaN                        not in ERCOT ZIP table
+    Sherman            NaN                  0.00                        not in ERCOT ZIP table
+    Swisher          north                   NaN                        not in ERCOT ZIP table
+      Terry       far_west                   NaN                        not in ERCOT ZIP table
+     Yoakum            NaN                  0.00                        not in ERCOT ZIP table
+
+Zones:
+         zone     zone_name  n_counties  area_km2
+        coast         Coast          17   42920.0
+         east          East          25   50788.0
+     far_west      Far West          23  111325.0
+        north         North          30   73060.0
+north_central North Central          35   77455.0
+        south         South          26   78950.0
+south_central South Central          24   53752.0
+         west          West          29   88470.0
+
+Counties split between zones (assigned to majority zone):
+     county          zone  zone_share
+       Kent         north        0.62
+       Lynn      far_west        0.65
+     Austin         coast        0.67
+Shackelford north_central        0.72
+     Burnet south_central        0.73
+     Borden      far_west        0.77
+  Val Verde          west        0.81
+       Jack north_central        0.84
+   Colorado south_central        0.85
+  Henderson          east        0.85
+    Bandera south_central        0.87
+   Atascosa         south        0.87
+    Haskell         north        0.87
+        Bee         south        0.87
+  Stonewall         north        0.88
+       Kerr          west        0.89
+     Jasper         coast        0.90
+
+Generators: 2,568 (2,303 not retired)
+  inside a zone shape:  2,542
+  assigned to nearest zone: 26 (max distance 87.9 km)
+
+Non-retired nameplate MW by zone and category:
+category       biomass  coal  gas_cc  gas_steam_ct  hydro  nuclear  other  solar  storage  wind
+zone                                                                                           
+coast                0  2737   13838         12100      0     2709    333   4228     5026   760
+east               114  4524    2960          1622      0        0     14   2591     1200     0
+far_west             0     0    1703           998      0        0     54   6836     2945  6424
+north                0     0    3631             2    104        0      5   4829     1142  9645
+north_central       11  2858   10864          5605     45     2430     94   8147     3933  5754
+south                0  1032    4997          1254     41        0    130   2693     2268  8898
+south_central       12  3178    5528          4090    242        0      2   1692     1747     0
+west                 0     0     728             7    136        0    536   2764      938  9072

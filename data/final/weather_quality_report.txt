@@ -1,0 +1,64 @@
+NOAA GHCNh weather for ERCOT -- data quality report
+====================================================
+
+Stations (zone, ID, name) and share of hours with a temperature value:
+                                                           coverage  interpolated
+zone          station     name                                                   
+coast         USW00012918 Houston Hobby                       1.000         0.001
+              USW00012960 Houston Intercontinental            1.000         0.000
+east          USW00013972 Tyler Pounds Field                  0.997         0.004
+              USW00093987 Lufkin Angelina Co                  0.992         0.001
+far_west      USW00003031 Odessa Schlemeyer Field             0.988         0.003
+              USW00023023 Midland International               0.996         0.001
+              USW00023040 Wink                                0.898         0.007
+north         USW00013966 Wichita Falls                       1.000         0.001
+              USW00093955 Paris                               0.968         0.006
+north_central USW00003927 Dallas/Fort Worth International     1.000         0.001
+              USW00013959 Waco Regional                       0.987         0.009
+south         USW00012919 Brownsville                         0.996         0.005
+              USW00012924 Corpus Christi International        1.000         0.000
+south_central USW00012921 San Antonio International           1.000         0.000
+              USW00013904 Austin Bergstrom                    1.000         0.000
+west          USW00013962 Abilene Regional                    0.998         0.002
+              USW00023034 San Angelo                          0.999         0.002
+
+Zone load weights by year (share of ERCOT load):
+      coast   east  far_west  north  north_central  south  south_central   west
+year                                                                           
+2018  0.283  0.035     0.067  0.020          0.323  0.083          0.160  0.030
+2019  0.282  0.034     0.078  0.019          0.315  0.082          0.159  0.029
+2020  0.288  0.036     0.086  0.018          0.305  0.081          0.158  0.028
+2021  0.289  0.037     0.090  0.018          0.299  0.081          0.159  0.027
+2022  0.274  0.036     0.096  0.023          0.299  0.080          0.165  0.026
+2023  0.272  0.034     0.113  0.024          0.287  0.080          0.164  0.026
+2024  0.267  0.033     0.125  0.028          0.281  0.079          0.161  0.026
+2025  0.265  0.033     0.134  0.030          0.275  0.080          0.159  0.025
+
+Hours: 70,128. Hours missing ERCOT-wide temperature: 0
+Hours missing each zone's temperature:
+temp_coast_f            0
+temp_east_f             0
+temp_far_west_f         0
+temp_north_f            0
+temp_north_central_f    0
+temp_south_f            1
+temp_south_central_f    0
+temp_west_f             0
+
+Sanity checks:
+  Coldest hour, DFW zone (Uri, Feb 2021 expected)     1.0 °F at 2021-02-16 07:00:00-06:00
+  Hottest hour, DFW zone                            108.5 °F at 2023-08-20 17:00:00-05:00
+  Coldest hour, ERCOT-wide                            8.9 °F at 2021-02-16 07:00:00-06:00
+  Hottest hour, ERCOT-wide                          104.9 °F at 2023-08-20 16:00:00-05:00
+
+Summary (°F):
+                      mean   min    max
+temp_coast_f          71.7  14.0  108.0
+temp_east_f           67.7   1.7  108.0
+temp_far_west_f       66.3   1.7  110.7
+temp_north_f          64.4  -4.0  109.0
+temp_north_central_f  67.9   1.0  108.5
+temp_south_f          74.7  19.0  102.3
+temp_south_central_f  70.1  10.0  107.1
+temp_west_f           67.0  -2.0  110.6
+temp_ercot_f          69.6   8.9  104.9

@@ -1,0 +1,14 @@
+# Raw downloads (~1 GB): too large for GitHub, rebuilt by the pipelines
+data/raw/
+
+# Python / Jupyter clutter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
+
+# Secrets (API keys, if added later)
+.env

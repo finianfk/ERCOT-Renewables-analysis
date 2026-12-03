@@ -1,0 +1,25 @@
+Texas county population (Census Vintage 2025, July 1 estimates)
+  counties with shapes:            254 (expected 254)
+  counties missing population:     0
+  counties missing from crosswalk: 0 (beyond the counties outside ERCOT)
+  sum of counties 2025:          31,709,821
+  Census state total 2025:       31,709,821
+  match:                           True
+
+Population by weather zone, 2025:
+  North Central      9,695,235  (30.6%)
+  Coast              8,179,773  (25.8%)
+  South Central      5,677,950  (17.9%)
+  South              2,491,594  (7.9%)
+  Outside ERCOT      2,283,790  (7.2%)
+  East               1,389,981  (4.4%)
+  North                876,443  (2.8%)
+  West                 600,603  (1.9%)
+  Far West             514,452  (1.6%)
+
+Largest counties, 2025:
+  Harris       Coast              5,045,026
+  Dallas       North Central      2,661,397
+  Tarrant      North Central      2,248,466
+  Bexar        South Central      2,160,088
+  Travis       South Central      1,389,670
