@@ -22,10 +22,6 @@ results, the reasoning, the conclusions, and any prose in the notebook or paper.
   standard errors, which plot fits which question).
 - Answer questions about the data, columns, pipelines and helpers, and state
   plainly what an output shows when asked (e.g. "the 2025 value is 0.39").
-- Raise caveats, confounders and data issues (e.g. Uri load shedding) that
-  affect a result.
-- Review the user's written analysis when asked, and point out errors,
-  unsupported claims or missing caveats. Don't rewrite it.
 
 **Claude doesn't:**
 - Write interpretation, takeaways, conclusions or discussion into the notebook's
